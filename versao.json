@@ -1,0 +1,8 @@
+{
+  "code": 1,
+  "name": "1.0",
+  "minApk": 1,
+  "notes": "Oliverbox 1.0: o jogo de blocos ganhou app próprio! 8 mundos (Campo, Floresta, Deserto, Mar, Gelo, Caverna, Vulcão e Nuvens), 8 bichos com 5 formas cada, quebrar e construir, e atualização automática.",
+  "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
+  "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
+}
