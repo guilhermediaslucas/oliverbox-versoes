@@ -1,8 +1,8 @@
 {
-  "code": 4,
-  "name": "1.1.1",
+  "code": 5,
+  "name": "1.2",
   "minApk": 4,
-  "notes": "Oliverbox 1.1.1: ícone novo, o Dragão Rei, também na tela de abertura. Precisa instalar o app de novo (botão Instalar no Menu).",
+  "notes": "Oliverbox 1.2: dois jogos novos na tela inicial. Evolução dos Bichos: escolha dragão, aranha, cobra ou formiga, nasça do ovinho, coma e vença outros bichos para crescer até o nível 50 e renasça mais forte (abre o Vulcão e a Montanha de Gelo). Rancho dos Bichos: dome cavalos e unicórnios com petiscos, monte, corra nas argolas, pule cercas e enfeite os bichos no estábulo. E o Menu agora tem o botão Sair do jogo.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
