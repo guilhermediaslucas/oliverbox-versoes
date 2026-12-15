@@ -1,8 +1,8 @@
 {
-  "code": 6,
-  "name": "1.2.1",
+  "code": 7,
+  "name": "1.3",
   "minApk": 4,
-  "notes": "Oliverbox 1.2.1: agora dá para jogar com controle Bluetooth. O analógico ou as setinhas andam, A pula, X faz a ação, Y vira o bicho, RB quebra e LT coloca o bloco da frente, LB troca o bloco e Start abre o Menu. Na tela inicial e nas janelas, as setinhas escolhem, A confirma e B volta.",
+  "notes": "Oliverbox 1.3: jogo novo, a Jornada dos Bichos! Escolha entre 9 bichos de elementos diferentes, ande pelas 8 fases com o seu bicho atrás, duele com bichos selvagens, treinadores e Mestres, pegue bichos cansados com a Bolha mágica e complete o Álbum (cada bicho tem um elemento, golpes do seu jeito e evolui 3 vezes). Na Evolução dos Bichos chegou o Tubarão, que vive no fundo do mar. No Dragão Serpente todo dragão mostra o nível no nome, e os maiores que você aparecem em vermelho. Na Vila Broto já tem bichos no mato e treinadores para o primeiro duelo. Na Aventura, as frutas não caem mais em cima das árvores. No Menu, Controle deixa escolher a função de cada botão. O botão 🏠 ao lado do som volta para a tela inicial, e a tela inicial tem o botão Sair.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
