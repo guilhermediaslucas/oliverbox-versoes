@@ -1,8 +1,8 @@
 {
-  "code": 2,
-  "name": "1.0.1",
+  "code": 3,
+  "name": "1.1",
   "minApk": 1,
-  "notes": "Oliverbox 1.0.1: a música volta sozinha quando o Android trava o som, botão fixo para virar o bicho amigo em qualquer mundo, a mamãe não fica mais presa voltando para o ninho e o jogo não fica mais pesado com o tempo.",
+  "notes": "Oliverbox 1.1: tela inicial com 3 jogos (Aventura dos Ovos, Dragão Serpente e Construir Livre) e escolha de mundo; personagem com roupa, boné, cabelo e cor de pele (pode tirar as cores de uma foto, que não fica guardada); Rádio com 17 músicas novas e botões para desligar a música ou todo o som; setas e cartão de missão explicando o que fazer e por quê; zona segura destacada; portais com a cara de cada mundo; todo bicho tem um ataque desde pequeno e as gosmas travessas viram moedas.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
