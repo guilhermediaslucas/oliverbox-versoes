@@ -1,8 +1,8 @@
 {
-  "code": 1,
-  "name": "1.0",
+  "code": 2,
+  "name": "1.0.1",
   "minApk": 1,
-  "notes": "Oliverbox 1.0: o jogo de blocos ganhou app próprio! 8 mundos (Campo, Floresta, Deserto, Mar, Gelo, Caverna, Vulcão e Nuvens), 8 bichos com 5 formas cada, quebrar e construir, e atualização automática.",
+  "notes": "Oliverbox 1.0.1: a música volta sozinha quando o Android trava o som, botão fixo para virar o bicho amigo em qualquer mundo, a mamãe não fica mais presa voltando para o ninho e o jogo não fica mais pesado com o tempo.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
