@@ -1,8 +1,8 @@
 {
-  "code": 13,
-  "name": "1.7.1",
+  "code": 14,
+  "name": "1.7.2",
   "minApk": 4,
-  "notes": "Oliverbox 1.7.1: agora dá para virar qualquer bicho em qualquer lugar: toque em 🐾 Virar bicho e escolha quem você quer ser. Bicho sem asa não voa mais no Construir Livre (o Oliver, o dragão, a fênix e a abelha continuam voando). E a tela inicial mostra, embaixo do carrossel, um desenho animado de cada jogo.",
+  "notes": "Oliverbox 1.7.2: no Parque do Oliver o bonequinho não atravessa mais as barracas e os brinquedos. E o jogo ficou mais leve: não acumula memória quando você troca de jogo várias vezes.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
