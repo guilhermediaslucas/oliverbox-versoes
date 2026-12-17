@@ -1,8 +1,8 @@
 {
-  "code": 9,
-  "name": "1.4.1",
+  "code": 10,
+  "name": "1.5",
   "minApk": 4,
-  "notes": "Oliverbox 1.4.1: na Jornada dos Bichos, a Casa da Cura ganhou o botão Juntar repetidos. Se você tem o mesmo bicho mais de uma vez, ele junta todos num só, com a experiência de todos e a cor mais rara, e o bicho pode até evoluir. O líder do time continua no lugar.",
+  "notes": "Oliverbox 1.5: a Cidade do Oliver ganhou vida! Ponha trilhos (ou a peça pronta Trenzinho) e um trem aparece sozinho: encoste no vagão para passear e toque em PULAR para descer. Cada casa com porta ganha um morador: os seus bichos passeiam pela cidade de dia, entram pela porta e vão dormir à noite (toque num deles para dar oi). O botão 📸 tira fotos da cidade, que ficam no 🖼️ Álbum. No controle Bluetooth, o botão Y abre o menu com todos os botões da cidade.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
