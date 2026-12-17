@@ -1,8 +1,8 @@
 {
-  "code": 10,
-  "name": "1.5",
+  "code": 11,
+  "name": "1.6",
   "minApk": 4,
-  "notes": "Oliverbox 1.5: a Cidade do Oliver ganhou vida! Ponha trilhos (ou a peça pronta Trenzinho) e um trem aparece sozinho: encoste no vagão para passear e toque em PULAR para descer. Cada casa com porta ganha um morador: os seus bichos passeiam pela cidade de dia, entram pela porta e vão dormir à noite (toque num deles para dar oi). O botão 📸 tira fotos da cidade, que ficam no 🖼️ Álbum. No controle Bluetooth, o botão Y abre o menu com todos os botões da cidade.",
+  "notes": "Oliverbox 1.6: chegou o Parque do Oliver! Ande pelo parque e passeie no carrossel, na roda-gigante, na montanha-russa e nas xícaras malucas (toque na tela para girar mais rápido). Nas barracas, derrube os patinhos, pesque os peixinhos e derrube as latas. Cada brinquedo e cada acerto dão tíquetes 🎟️, que podem ser trocados na Barraca de prêmios por pelúcias dos bichos, balões coloridos e um show de fogos de artifício.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
