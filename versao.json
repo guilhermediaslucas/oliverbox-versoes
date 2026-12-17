@@ -1,8 +1,8 @@
 {
-  "code": 12,
-  "name": "1.7",
+  "code": 13,
+  "name": "1.7.1",
   "minApk": 4,
-  "notes": "Oliverbox 1.7: chegaram os Pilotos do Oliver! Dirija carro na cidade, avião nas ilhas e barco no mar, com a câmera lá do alto. Desça e ande a pé, pegue outro carro (o motorista empresta), o caminhão de bombeiros, o carro de sorvete, o ônibus, o carro de corrida, o monster truck e o trator. Bateu demais? O carro solta fumaça e perde uma roda: toque em Consertar. No mar dá para nadar, mergulhar atrás de baús de tesouro e pegar jet ski, veleiro e barco-pato. No céu, pule do avião com a mochila a jato, troque de avião no ar ou pouse numa ilha. E a tela inicial virou um carrossel: um jogo grande por vez, com a voz falando o nome.",
+  "notes": "Oliverbox 1.7.1: agora dá para virar qualquer bicho em qualquer lugar: toque em 🐾 Virar bicho e escolha quem você quer ser. Bicho sem asa não voa mais no Construir Livre (o Oliver, o dragão, a fênix e a abelha continuam voando). E a tela inicial mostra, embaixo do carrossel, um desenho animado de cada jogo.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
