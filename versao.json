@@ -1,8 +1,8 @@
 {
-  "code": 11,
-  "name": "1.6",
+  "code": 12,
+  "name": "1.7",
   "minApk": 4,
-  "notes": "Oliverbox 1.6: chegou o Parque do Oliver! Ande pelo parque e passeie no carrossel, na roda-gigante, na montanha-russa e nas xícaras malucas (toque na tela para girar mais rápido). Nas barracas, derrube os patinhos, pesque os peixinhos e derrube as latas. Cada brinquedo e cada acerto dão tíquetes 🎟️, que podem ser trocados na Barraca de prêmios por pelúcias dos bichos, balões coloridos e um show de fogos de artifício.",
+  "notes": "Oliverbox 1.7: chegaram os Pilotos do Oliver! Dirija carro na cidade, avião nas ilhas e barco no mar, com a câmera lá do alto. Desça e ande a pé, pegue outro carro (o motorista empresta), o caminhão de bombeiros, o carro de sorvete, o ônibus, o carro de corrida, o monster truck e o trator. Bateu demais? O carro solta fumaça e perde uma roda: toque em Consertar. No mar dá para nadar, mergulhar atrás de baús de tesouro e pegar jet ski, veleiro e barco-pato. No céu, pule do avião com a mochila a jato, troque de avião no ar ou pouse numa ilha. E a tela inicial virou um carrossel: um jogo grande por vez, com a voz falando o nome.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
