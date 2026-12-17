@@ -1,8 +1,8 @@
 {
-  "code": 7,
-  "name": "1.3",
+  "code": 8,
+  "name": "1.4",
   "minApk": 4,
-  "notes": "Oliverbox 1.3: jogo novo, a Jornada dos Bichos! Escolha entre 9 bichos de elementos diferentes, ande pelas 8 fases com o seu bicho atrás, duele com bichos selvagens, treinadores e Mestres, pegue bichos cansados com a Bolha mágica e complete o Álbum (cada bicho tem um elemento, golpes do seu jeito e evolui 3 vezes). Na Evolução dos Bichos chegou o Tubarão, que vive no fundo do mar. No Dragão Serpente todo dragão mostra o nível no nome, e os maiores que você aparecem em vermelho. Na Vila Broto já tem bichos no mato e treinadores para o primeiro duelo. Na Aventura, as frutas não caem mais em cima das árvores. No Menu, Controle deixa escolher a função de cada botão. O botão 🏠 ao lado do som volta para a tela inicial, e a tela inicial tem o botão Sair.",
+  "notes": "Oliverbox 1.4: jogo novo, a Cidade do Oliver! São 3 terrenos que ficam salvos, no campo, na praia, na neve ou nas nuvens. Coloque peças prontas (casinha, árvore, torre, ponte, piscina e piano de chão), vença os desafios de construir seguindo o desenho para ganhar o arco-íris, a fazendinha, o farol, o castelo, o foguete e a roda-gigante, e use o pincel, a linha, a borracha grande, o desfazer e o espelho. Tem blocos vivos: porta que abre sozinha, lampião que acende à noite, notas musicais, pula-pula, água, flores e fogos. Na Jornada dos Bichos os bichos não ficam mais escondidos no duelo, pegar um bicho repetido junta os dois num só mais forte, o botão 🎒 Mochila organiza o time no meio do caminho, e chegaram a história da Professora Flora, o rival Kiko e o menu de duelo com Lutar, Mochila, Bichos e Fugir. O vidro agora é transparente.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
