@@ -1,8 +1,8 @@
 {
-  "code": 14,
-  "name": "1.7.2",
+  "code": 15,
+  "name": "1.8",
   "minApk": 4,
-  "notes": "Oliverbox 1.7.2: no Parque do Oliver o bonequinho não atravessa mais as barracas e os brinquedos. E o jogo ficou mais leve: não acumula memória quando você troca de jogo várias vezes.",
+  "notes": "Oliverbox 1.8: chegou o Monstrão do Oliver! Monte o seu monster truck na garagem (chamas, dino, tubarão, dragão, ônibus e o Raio, que se ganha com 40 estrelas) e brinque numa arena enorme: Mega Pulo, argolas no ar, gol com bola gigante, boliche de pinos gigantes, poça de lama, coisas para esmagar, missões faladas e monstrões de bate-bate.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
