@@ -1,8 +1,8 @@
 {
-  "code": 15,
-  "name": "1.8",
+  "code": 16,
+  "name": "1.9",
   "minApk": 4,
-  "notes": "Oliverbox 1.8: chegou o Monstrão do Oliver! Monte o seu monster truck na garagem (chamas, dino, tubarão, dragão, ônibus e o Raio, que se ganha com 40 estrelas) e brinque numa arena enorme: Mega Pulo, argolas no ar, gol com bola gigante, boliche de pinos gigantes, poça de lama, coisas para esmagar, missões faladas e monstrões de bate-bate.",
+  "notes": "Oliverbox 1.9: chegou Gigantes na Cidade! Escolha o seu gigante (dragão, robô, gatão e, juntando estrelas, ursão, coelhão, polvo e unicórnio), suba nos prédios de blocos com três gigantes amigos, dê socos e pisões, coma as frutas das janelas, estoure balões de presente e ache o tesouro do prédio dourado. Os robôs construtores montam cidades novas de dia, de tarde, de noite e na neve. E mais: o som agora tem botões separados para música, trocar música, efeitos e voz, e a roda-gigante do Parque não entra mais no chão.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
