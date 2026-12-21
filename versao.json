@@ -1,8 +1,8 @@
 {
-  "code": 16,
-  "name": "1.9",
+  "code": 17,
+  "name": "1.10",
   "minApk": 4,
-  "notes": "Oliverbox 1.9: chegou Gigantes na Cidade! Escolha o seu gigante (dragão, robô, gatão e, juntando estrelas, ursão, coelhão, polvo e unicórnio), suba nos prédios de blocos com três gigantes amigos, dê socos e pisões, coma as frutas das janelas, estoure balões de presente e ache o tesouro do prédio dourado. Os robôs construtores montam cidades novas de dia, de tarde, de noite e na neve. E mais: o som agora tem botões separados para música, trocar música, efeitos e voz, e a roda-gigante do Parque não entra mais no chão.",
+  "notes": "Oliverbox 1.10: o Monstrão ficou bem mais divertido! Tem corrida de 2 voltas pelos arcos contra os monstrões amigos (uma setinha mostra o caminho), moedas para pegar em cima das rampas, mortal no ar (pule e aperte o pulo de novo), baú dourado e chuva de moedas que aparecem de surpresa, missões novas e presentes para ganhar com estrelas: monstrões abelha, foguete e unicórnio e rastros de arco-íris, estrelas e confete. As músicas foram refeitas com instrumentos mais bonitos (piano, harpa, marimba, caixinha de música e bateria de verdade) e a música volta sozinha se o tablet parar o som. Nos Gigantes, os balões voam mais baixo e é bem mais fácil pegar.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
