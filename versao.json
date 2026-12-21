@@ -1,8 +1,8 @@
 {
-  "code": 17,
-  "name": "1.10",
+  "code": 18,
+  "name": "1.11",
   "minApk": 4,
-  "notes": "Oliverbox 1.10: o Monstrão ficou bem mais divertido! Tem corrida de 2 voltas pelos arcos contra os monstrões amigos (uma setinha mostra o caminho), moedas para pegar em cima das rampas, mortal no ar (pule e aperte o pulo de novo), baú dourado e chuva de moedas que aparecem de surpresa, missões novas e presentes para ganhar com estrelas: monstrões abelha, foguete e unicórnio e rastros de arco-íris, estrelas e confete. As músicas foram refeitas com instrumentos mais bonitos (piano, harpa, marimba, caixinha de música e bateria de verdade) e a música volta sozinha se o tablet parar o som. Nos Gigantes, os balões voam mais baixo e é bem mais fácil pegar.",
+  "notes": "Oliverbox 1.11: os Pilotos ficaram bem mais divertidos! Agora tem sempre uma missão na tela (a voz conta e a setinha mostra o caminho): apagar fogueirinhas com o caminhão de bombeiros, entregar sorvete aos bichinhos com o carro de sorvete, dar carona, levar patinhos, passar por arcos e achar tesouros. Na cidade e no mar tem corrida de 2 voltas contra 3 pilotos amigos (passe pelo arco xadrez para começar), e fileiras de moedas nas ruas, no mar e no céu: 10 moedas valem 1 estrela.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
