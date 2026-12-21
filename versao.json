@@ -1,8 +1,8 @@
 {
-  "code": 24,
-  "name": "1.17",
+  "code": 25,
+  "name": "1.18",
   "minApk": 4,
-  "notes": "Oliverbox 1.17: Aventura dos Ovos com desafios. Depois das 3 estrelas, cada mundo tem 3 desafios 🏅: levar um ovo até a cesta sem a guardiã pegar você, estourar 5 gosmas pulando em cima e vencer a Gosma Rei, uma gosma gigante de coroa que precisa de 3 pulos. Cada desafio vale moedas, e os 3 de um mundo valem um ovo dourado ou arco-íris. O cartão de missão e a lista de mundos mostram os desafios.",
+  "notes": "Oliverbox 1.18: Cidade do Oliver com pedidos e missões. Os moradores pedem coisas num balãozinho (flor, lampião, pula-pula, água, música ou fogos) e a setinha amarela mostra quem pediu. Tocar no morador já escolhe o bloco certo, e colocar perto da casa dele dá corações e moedas. A cada 5 corações tem festa na cidade com fogos. Há também missões faladas (peça pronta, foto, trenzinho, noite, desafio, notas de música), e cada uma vale 8 moedas.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
