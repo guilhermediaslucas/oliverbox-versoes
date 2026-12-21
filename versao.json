@@ -1,8 +1,8 @@
 {
-  "code": 19,
-  "name": "1.12",
+  "code": 20,
+  "name": "1.13",
   "minApk": 4,
-  "notes": "Oliverbox 1.12: nos Gigantes na Cidade chegou o Prédio Chefão, uma torre roxa de brinquedo com cara e braços que joga blocos de espuma (só fazem plof!). Dê um soco no bloco para ele voltar e derrubar pedaços do Chefão; desmontar o Chefão vale 10 estrelas. Os prédios derrubados agora soltam poderes: corrida de raio, pulo de mola e soco arco-íris. E duas missões novas.",
+  "notes": "Oliverbox 1.13: o Parque do Oliver ficou cheio de prêmios. No carrossel, pegue as argolas quando o cavalinho passar (a dourada vale mais); na roda-gigante, toque nas estrelas; na montanha-russa, o carrinho pega moedas. Chegou a Máquina da garra, que pega pelúcias de verdade, e a cartela de carimbos: brincou em tudo, ganha um troféu, 10 tíquetes e fogos.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
