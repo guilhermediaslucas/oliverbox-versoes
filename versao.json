@@ -1,8 +1,8 @@
 {
-  "code": 22,
-  "name": "1.15",
+  "code": 23,
+  "name": "1.16",
   "minApk": 4,
-  "notes": "Oliverbox 1.15: Rancho dos Bichos mais rico. Missões faladas com prêmio e uma setinha amarela que mostra o caminho; a corrida das argolas agora é contra a Lili e o Bento, e cada corrida dá uma roseta pendurada no estábulo; ovelhinhas que seguem você até o cercado; um cavalo dourado (e depois um arco-íris) que aparece de vez em quando e só é alcançado montado; enfeites novos: sela dourada, coroa de rei e manta de festa.",
+  "notes": "Oliverbox 1.16: Dragão Serpente mais rico. Missões faladas com prêmio e uma setinha amarela; caixas de poder (ímã gigante, turbo sem fim, escudo e brilhos em dobro); a coroa do Rei dos céus, que fica com o maior dragão; a chuva de estrelas douradas; e cores novas de dragão (fogo, gelo, floresta, noite, ouro e arco-íris), que aparecem cumprindo missões e são escolhidas antes de jogar.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
