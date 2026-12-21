@@ -1,8 +1,8 @@
 {
-  "code": 18,
-  "name": "1.11",
+  "code": 19,
+  "name": "1.12",
   "minApk": 4,
-  "notes": "Oliverbox 1.11: os Pilotos ficaram bem mais divertidos! Agora tem sempre uma missão na tela (a voz conta e a setinha mostra o caminho): apagar fogueirinhas com o caminhão de bombeiros, entregar sorvete aos bichinhos com o carro de sorvete, dar carona, levar patinhos, passar por arcos e achar tesouros. Na cidade e no mar tem corrida de 2 voltas contra 3 pilotos amigos (passe pelo arco xadrez para começar), e fileiras de moedas nas ruas, no mar e no céu: 10 moedas valem 1 estrela.",
+  "notes": "Oliverbox 1.12: nos Gigantes na Cidade chegou o Prédio Chefão, uma torre roxa de brinquedo com cara e braços que joga blocos de espuma (só fazem plof!). Dê um soco no bloco para ele voltar e derrubar pedaços do Chefão; desmontar o Chefão vale 10 estrelas. Os prédios derrubados agora soltam poderes: corrida de raio, pulo de mola e soco arco-íris. E duas missões novas.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
