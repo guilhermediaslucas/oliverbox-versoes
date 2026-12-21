@@ -1,8 +1,8 @@
 {
-  "code": 23,
-  "name": "1.16",
+  "code": 24,
+  "name": "1.17",
   "minApk": 4,
-  "notes": "Oliverbox 1.16: Dragão Serpente mais rico. Missões faladas com prêmio e uma setinha amarela; caixas de poder (ímã gigante, turbo sem fim, escudo e brilhos em dobro); a coroa do Rei dos céus, que fica com o maior dragão; a chuva de estrelas douradas; e cores novas de dragão (fogo, gelo, floresta, noite, ouro e arco-íris), que aparecem cumprindo missões e são escolhidas antes de jogar.",
+  "notes": "Oliverbox 1.17: Aventura dos Ovos com desafios. Depois das 3 estrelas, cada mundo tem 3 desafios 🏅: levar um ovo até a cesta sem a guardiã pegar você, estourar 5 gosmas pulando em cima e vencer a Gosma Rei, uma gosma gigante de coroa que precisa de 3 pulos. Cada desafio vale moedas, e os 3 de um mundo valem um ovo dourado ou arco-íris. O cartão de missão e a lista de mundos mostram os desafios.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
