@@ -1,8 +1,8 @@
 {
-  "code": 25,
-  "name": "1.18",
+  "code": 26,
+  "name": "1.19",
   "minApk": 4,
-  "notes": "Oliverbox 1.18: Cidade do Oliver com pedidos e missões. Os moradores pedem coisas num balãozinho (flor, lampião, pula-pula, água, música ou fogos) e a setinha amarela mostra quem pediu. Tocar no morador já escolhe o bloco certo, e colocar perto da casa dele dá corações e moedas. A cada 5 corações tem festa na cidade com fogos. Há também missões faladas (peça pronta, foto, trenzinho, noite, desafio, notas de música), e cada uma vale 8 moedas.",
+  "notes": "Oliverbox 1.19: Construir Livre com presentes e missões. Cada mundo esconde 6 presentes, alguns em cima das árvores, com um raio de luz para achar de longe. Cada presente dá moedas e uma surpresa (chuva de moedas, pulo de foguete ou fogos), e depois de achar todos aparecem outros. Há também missões de construir (torre, ponte em cima da água, voar bem alto, usar cores diferentes), e cada uma vale 8 moedas.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
