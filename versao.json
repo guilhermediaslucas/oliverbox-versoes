@@ -1,8 +1,8 @@
 {
-  "code": 26,
-  "name": "1.19",
+  "code": 27,
+  "name": "1.20",
   "minApk": 4,
-  "notes": "Oliverbox 1.19: Construir Livre com presentes e missões. Cada mundo esconde 6 presentes, alguns em cima das árvores, com um raio de luz para achar de longe. Cada presente dá moedas e uma surpresa (chuva de moedas, pulo de foguete ou fogos), e depois de achar todos aparecem outros. Há também missões de construir (torre, ponte em cima da água, voar bem alto, usar cores diferentes), e cada uma vale 8 moedas.",
+  "notes": "Oliverbox 1.20: Monstrão com poderes, Rei e noite. Na arena há caixas de poder: foguete (muito rápido), ímã (as moedas vêm sozinhas) e mola (pulo bem alto para mortal duplo). De vez em quando chega o Monstrão Rei, um monstrão gigante de coroa: bata nele 5 vezes para vencer e ganhar 10 estrelas e uma coroa. Na garagem, o botão da lua liga o Show da Noite, com holofotes e fogos. Também há missões novas.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
