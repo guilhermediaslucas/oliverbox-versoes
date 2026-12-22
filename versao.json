@@ -1,8 +1,8 @@
 {
-  "code": 30,
-  "name": "1.23",
+  "code": 31,
+  "name": "1.24",
   "minApk": 4,
-  "notes": "Oliverbox 1.23: Gigantes com fantasias. Depois do unicórnio, as estrelas dão fantasias para o seu gigante: chapéu de festa, óculos escuros, coroa e capa de herói. Escolha no botão de trocar gigante. Ao lado das estrelas aparece o próximo presente.",
+  "notes": "Oliverbox 1.24: Evolução com amiguinho. Agora um dos seus outros bichos vem junto como amiguinho: ele ajuda quando você luta e pega as frutinhas perto de você. Quanto mais aquele bicho já cresceu, mais evoluído ele vem. Toque no botão da patinha para trocar. Também há missões novas com o amiguinho.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
