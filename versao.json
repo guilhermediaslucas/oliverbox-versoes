@@ -1,8 +1,8 @@
 {
-  "code": 29,
-  "name": "1.22",
+  "code": 30,
+  "name": "1.23",
   "minApk": 4,
-  "notes": "Oliverbox 1.22: Pilotos com álbum e rastros. Cada veículo pilotado pela primeira vez vira figurinha no álbum (são 14, na cidade, no mar e no céu). As estrelas dos três lugares somam juntas e dão rastros de presente: arco-íris, estrelinhas, bolhas e confete. Também há uma missão nova: pilotar um veículo diferente.",
+  "notes": "Oliverbox 1.23: Gigantes com fantasias. Depois do unicórnio, as estrelas dão fantasias para o seu gigante: chapéu de festa, óculos escuros, coroa e capa de herói. Escolha no botão de trocar gigante. Ao lado das estrelas aparece o próximo presente.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
