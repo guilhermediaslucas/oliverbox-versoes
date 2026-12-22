@@ -1,8 +1,8 @@
 {
-  "code": 33,
-  "name": "1.26",
+  "code": 34,
+  "name": "1.27",
   "minApk": 4,
-  "notes": "Oliverbox 1.26: Rancho com potrinhos. Com dois cavalos no piquete nasce um potrinho que segue você. Pegue maçãs: ele come, vira pônei e depois um cavalo novo para montar. Alguns nascem com cores que só os potrinhos têm: rosa, lilás, azulado e estrelado. Veja a coleção de pelagens no Estábulo.",
+  "notes": "Oliverbox 1.27: Dragão Serpente com o Dragão das Nuvens. De vez em quando chega um dragão gigante e manso com 6 estrelas nas costas. Voe por cima de cada estrela: pegando todas, ele vira uma chuva de brilhos e você ganha um troféu. Também há uma missão nova para vencer o Dragão das Nuvens.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
