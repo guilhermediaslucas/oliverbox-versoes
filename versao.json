@@ -1,8 +1,8 @@
 {
-  "code": 31,
-  "name": "1.24",
+  "code": 32,
+  "name": "1.25",
   "minApk": 4,
-  "notes": "Oliverbox 1.24: Evolução com amiguinho. Agora um dos seus outros bichos vem junto como amiguinho: ele ajuda quando você luta e pega as frutinhas perto de você. Quanto mais aquele bicho já cresceu, mais evoluído ele vem. Toque no botão da patinha para trocar. Também há missões novas com o amiguinho.",
+  "notes": "Oliverbox 1.25: Jornada com ovo misterioso. A Professora Flora manda um ovo que flutua em cima do seu bicho. Ande bastante e ele choca: nasce um bicho novo para o time, às vezes de cor rara. Depois chega outro ovo. Também há um desafio novo: chocar um ovo.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
