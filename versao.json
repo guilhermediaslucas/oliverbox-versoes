@@ -1,8 +1,8 @@
 {
-  "code": 32,
-  "name": "1.25",
+  "code": 33,
+  "name": "1.26",
   "minApk": 4,
-  "notes": "Oliverbox 1.25: Jornada com ovo misterioso. A Professora Flora manda um ovo que flutua em cima do seu bicho. Ande bastante e ele choca: nasce um bicho novo para o time, às vezes de cor rara. Depois chega outro ovo. Também há um desafio novo: chocar um ovo.",
+  "notes": "Oliverbox 1.26: Rancho com potrinhos. Com dois cavalos no piquete nasce um potrinho que segue você. Pegue maçãs: ele come, vira pônei e depois um cavalo novo para montar. Alguns nascem com cores que só os potrinhos têm: rosa, lilás, azulado e estrelado. Veja a coleção de pelagens no Estábulo.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
