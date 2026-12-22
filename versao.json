@@ -1,8 +1,8 @@
 {
-  "code": 36,
-  "name": "1.29",
+  "code": 37,
+  "name": "1.30",
   "minApk": 4,
-  "notes": "Oliverbox 1.29: Cidade com presentes dos moradores. Os corações dos pedidos agora dão peças novas: sorveteria com 3, parquinho com escorregador e balanço com 8, chafariz com 14 e balão de ar quente com 20. O cartão mostra quando chega o próximo presente.",
+  "notes": "Oliverbox 1.30: Construir Livre com bichinhos visitantes. Ponha 4 blocos iguais juntinhos e chega um bichinho para morar ali: joaninha nas folhas, minhoca na terra, siri na areia, pinguim na neve, borboleta no arco-íris, ovelhinha na lã e passarinho em cima de uma torre. Toque no cartão para ver o álbum.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
