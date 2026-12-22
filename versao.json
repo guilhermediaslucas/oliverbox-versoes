@@ -1,8 +1,8 @@
 {
-  "code": 35,
-  "name": "1.28",
+  "code": 36,
+  "name": "1.29",
   "minApk": 4,
-  "notes": "Oliverbox 1.28: Aventura com pintinhos perdidos. Cada mundo esconde 5 pintinhos: escute o piu-piu, que fica mais alto quando você chega perto, e encoste para achar. Os pintinhos achados vão morar na Base, perto da chocadeira. A lista de mundos mostra quantos você já achou.",
+  "notes": "Oliverbox 1.29: Cidade com presentes dos moradores. Os corações dos pedidos agora dão peças novas: sorveteria com 3, parquinho com escorregador e balanço com 8, chafariz com 14 e balão de ar quente com 20. O cartão mostra quando chega o próximo presente.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
