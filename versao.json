@@ -1,8 +1,8 @@
 {
-  "code": 27,
-  "name": "1.20",
+  "code": 28,
+  "name": "1.21",
   "minApk": 4,
-  "notes": "Oliverbox 1.20: Monstrão com poderes, Rei e noite. Na arena há caixas de poder: foguete (muito rápido), ímã (as moedas vêm sozinhas) e mola (pulo bem alto para mortal duplo). De vez em quando chega o Monstrão Rei, um monstrão gigante de coroa: bata nele 5 vezes para vencer e ganhar 10 estrelas e uma coroa. Na garagem, o botão da lua liga o Show da Noite, com holofotes e fogos. Também há missões novas.",
+  "notes": "Oliverbox 1.21: Parque com carrinho bate-bate. No canto do parque há uma pista de bate-bate: dirija o carrinho e bata nos carrinhos dos bichos para ganhar tíquetes. A cartela agora tem 9 carimbos, e uma setinha amarela leva até o brinquedo que ainda falta.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
