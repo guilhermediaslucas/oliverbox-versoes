@@ -1,8 +1,8 @@
 {
-  "code": 39,
-  "name": "1.32",
+  "code": 40,
+  "name": "1.33",
   "minApk": 4,
-  "notes": "Oliverbox 1.32: Parque com pula-pula. Um castelo inflável novo perto do derruba-latas: o bonequinho quica sozinho, vai até as estrelas e, tocando na tela, dá um pulão com cambalhota para pegar as estrelas lá do alto. As estrelas viram tíquetes e o pula-pula ganhou carimbo na cartela.",
+  "notes": "Oliverbox 1.33: Pilotos com lava-rápido. Na cidade o carro fica sujinho de lama andando e batendo. Siga a setinha até o novo lava-rápido, passe por dentro e veja as escovas girando e a espuma: o carro sai limpinho e brilhando e ganha estrelas. Tem missão nova de lavar o carro.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
