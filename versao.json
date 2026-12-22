@@ -1,8 +1,8 @@
 {
-  "code": 40,
-  "name": "1.33",
+  "code": 41,
+  "name": "1.34",
   "minApk": 4,
-  "notes": "Oliverbox 1.33: Pilotos com lava-rápido. Na cidade o carro fica sujinho de lama andando e batendo. Siga a setinha até o novo lava-rápido, passe por dentro e veja as escovas girando e a espuma: o carro sai limpinho e brilhando e ganha estrelas. Tem missão nova de lavar o carro.",
+  "notes": "Oliverbox 1.34: Gigantes com bola gigante. Agora tem uma bola enorme na rua: ande até ela para chutar nos prédios, dê um soco para um chute bem forte e pule em cima dela para quicar lá no alto. Cada cidade tem uma bola diferente: de praia, melancia, estrelada e enfeite de festa. Tem duas missões novas.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
