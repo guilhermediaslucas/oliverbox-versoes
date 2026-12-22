@@ -1,8 +1,8 @@
 {
-  "code": 37,
-  "name": "1.30",
+  "code": 38,
+  "name": "1.31",
   "minApk": 4,
-  "notes": "Oliverbox 1.30: Construir Livre com bichinhos visitantes. Ponha 4 blocos iguais juntinhos e chega um bichinho para morar ali: joaninha nas folhas, minhoca na terra, siri na areia, pinguim na neve, borboleta no arco-íris, ovelhinha na lã e passarinho em cima de uma torre. Toque no cartão para ver o álbum.",
+  "notes": "Oliverbox 1.31: Monstrão com dominós gigantes. Bata num dominó no meio da arena e veja todos caírem, um atrás do outro, tocando uma musiquinha. Caíram todos? Ganha 5 estrelas, e eles levantam num desenho novo: arco, S ou caracol.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
