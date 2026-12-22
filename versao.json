@@ -1,8 +1,8 @@
 {
-  "code": 38,
-  "name": "1.31",
+  "code": 39,
+  "name": "1.32",
   "minApk": 4,
-  "notes": "Oliverbox 1.31: Monstrão com dominós gigantes. Bata num dominó no meio da arena e veja todos caírem, um atrás do outro, tocando uma musiquinha. Caíram todos? Ganha 5 estrelas, e eles levantam num desenho novo: arco, S ou caracol.",
+  "notes": "Oliverbox 1.32: Parque com pula-pula. Um castelo inflável novo perto do derruba-latas: o bonequinho quica sozinho, vai até as estrelas e, tocando na tela, dá um pulão com cambalhota para pegar as estrelas lá do alto. As estrelas viram tíquetes e o pula-pula ganhou carimbo na cartela.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
