@@ -1,8 +1,8 @@
 {
-  "code": 42,
-  "name": "1.35",
+  "code": 43,
+  "name": "1.36",
   "minApk": 4,
-  "notes": "Oliverbox 1.35: Evolução com frutona. Agora aparece uma fruta enorme pelo mapa: siga a setinha e ataque até ela estourar. Cada golpe solta frutinhas e, no estouro, o seu bicho vira GIGANTE por alguns segundos: ninguém machuca você e é só passar por cima dos outros bichos para vencer. Funciona também com o tubarão, no fundo do mar. Tem duas missões novas.",
+  "notes": "Oliverbox 1.36: novidades em três jogos. Dragão Serpente: nuvem mágica, voe em volta dela para acender as 12 luzes e ela abre numa chuva de brilhos. Rancho dos Bichos: horta gigante, plante, regue e puxe cenouras, abóboras, melancias e morangos enormes, e os bichos vêm correndo comer. Jornada dos Bichos: agora o seu bicho fareja tesouros enterrados; siga ele e cavem juntos para abrir o baú. Cada jogo tem uma missão nova.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
