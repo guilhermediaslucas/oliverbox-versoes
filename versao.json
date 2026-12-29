@@ -1,8 +1,8 @@
 {
-  "code": 46,
-  "name": "1.39",
+  "code": 47,
+  "name": "1.40",
   "minApk": 4,
-  "notes": "Oliverbox 1.39: o Construir Livre ganhou o Trator Mágico! Toque em 🚜 e dirija: ele fura túneis nos morros e faz estrada de arco-íris no ar. Siga a setinha até as estrelas, e com cinco tem festa e trator turbo. Dá para escolher de que bloco a estrada é feita, e o que ele construiu não quebra.",
+  "notes": "Oliverbox 1.40: o Monstrão ganhou o Grande Salto! Suba a rampa e voe por cima da fila de carrinhos. A cada salto a fila cresce, até 8! Se cair em cima, eles amassam e voltam. Quem pula os 8 vira campeão, e a fila muda para bolos e patinhos.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
