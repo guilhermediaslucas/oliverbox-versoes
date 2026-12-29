@@ -1,8 +1,8 @@
 {
-  "code": 43,
-  "name": "1.36",
+  "code": 44,
+  "name": "1.37",
   "minApk": 4,
-  "notes": "Oliverbox 1.36: novidades em três jogos. Dragão Serpente: nuvem mágica, voe em volta dela para acender as 12 luzes e ela abre numa chuva de brilhos. Rancho dos Bichos: horta gigante, plante, regue e puxe cenouras, abóboras, melancias e morangos enormes, e os bichos vêm correndo comer. Jornada dos Bichos: agora o seu bicho fareja tesouros enterrados; siga ele e cavem juntos para abrir o baú. Cada jogo tem uma missão nova.",
+  "notes": "Oliverbox 1.37: a Aventura dos Ovos ganhou um canhão de circo em cada mundo! Entre no canhão, escolha um pufe colorido e BUM: voe estourando os balões até quicar no pufe. Acertando todos os pufes, o circo dá um ovo. E no meio do caminho tem outro canhão: pegue o ovo no ninho, entre nele e fuja voando até a cesta.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
