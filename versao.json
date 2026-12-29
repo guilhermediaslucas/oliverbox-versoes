@@ -1,8 +1,8 @@
 {
-  "code": 45,
-  "name": "1.38",
+  "code": 46,
+  "name": "1.39",
   "minApk": 4,
-  "notes": "Oliverbox 1.38: a Cidade ganhou o Trem dos Amiguinhos! Toque em 🚂 e vire o maquinista: quando um bichinho levantar a mão ao lado do trilho, toque em Parar. Cada um que sobe põe mais um vagão no trem, e com o trem cheio tem festa com fogos. Também dá para fazer o seu próprio caminho de trilhos.",
+  "notes": "Oliverbox 1.39: o Construir Livre ganhou o Trator Mágico! Toque em 🚜 e dirija: ele fura túneis nos morros e faz estrada de arco-íris no ar. Siga a setinha até as estrelas, e com cinco tem festa e trator turbo. Dá para escolher de que bloco a estrada é feita, e o que ele construiu não quebra.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
