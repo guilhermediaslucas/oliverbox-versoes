@@ -1,8 +1,8 @@
 {
-  "code": 44,
-  "name": "1.37",
+  "code": 45,
+  "name": "1.38",
   "minApk": 4,
-  "notes": "Oliverbox 1.37: a Aventura dos Ovos ganhou um canhão de circo em cada mundo! Entre no canhão, escolha um pufe colorido e BUM: voe estourando os balões até quicar no pufe. Acertando todos os pufes, o circo dá um ovo. E no meio do caminho tem outro canhão: pegue o ovo no ninho, entre nele e fuja voando até a cesta.",
+  "notes": "Oliverbox 1.38: a Cidade ganhou o Trem dos Amiguinhos! Toque em 🚂 e vire o maquinista: quando um bichinho levantar a mão ao lado do trilho, toque em Parar. Cada um que sobe põe mais um vagão no trem, e com o trem cheio tem festa com fogos. Também dá para fazer o seu próprio caminho de trilhos.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
