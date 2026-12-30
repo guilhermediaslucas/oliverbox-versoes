@@ -1,8 +1,8 @@
 {
-  "code": 47,
-  "name": "1.40",
+  "code": 48,
+  "name": "1.41",
   "minApk": 4,
-  "notes": "Oliverbox 1.40: o Monstrão ganhou o Grande Salto! Suba a rampa e voe por cima da fila de carrinhos. A cada salto a fila cresce, até 8! Se cair em cima, eles amassam e voltam. Quem pula os 8 vira campeão, e a fila muda para bolos e patinhos.",
+  "notes": "Oliverbox 1.41: o Parque ganhou um toboágua gigante! 💦 Suba de elevador, desça de boia pelo tobogã arco-íris em cima do mar, pegue as estrelas, derrube os patinhos, passe nas setas de turbo e termine com um tchibum na piscina. Tem carimbo novo na cartela, e as pelúcias ficaram mais coloridas.",
   "html": "https://raw.githubusercontent.com/guilhermediaslucas/oliverbox-versoes/main/web/index.html",
   "apk": "https://github.com/guilhermediaslucas/oliverbox-versoes/releases/latest/download/Oliverbox.apk"
 }
